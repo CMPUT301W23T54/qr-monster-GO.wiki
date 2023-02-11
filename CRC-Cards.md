@@ -1,24 +1,24 @@
 # Player
-## PlayerAccounts
+###  PlayerAccounts
 This is a player account
 
-## PlayerProfile
+### PlayerProfile
 This is a player profile 
 
-## PlayerActivity
+### PlayerActivity
 
-## Friendlist 
+### Friendlist 
 
-## FriendListAdapter
+### FriendListAdapter
 
-## 
-
-## PlayerDB
+### PlayerDB
 
 
-## PlayerDBConnector
+### PlayerDBConnector
+ 
 
-## Player
+### Player
+
 
 
 
