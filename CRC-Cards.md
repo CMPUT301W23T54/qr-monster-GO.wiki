@@ -1,11 +1,17 @@
 # Player
 ###  PlayerAccounts
-This is a player account
+| Responsibilities | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
 
 ### PlayerProfile
-This is a player profile 
+| PlayerProfile | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |### PlayerActivity
 
-### PlayerActivity
+
 
 ### Friendlist 
 
@@ -20,6 +26,7 @@ This is a player profile
 ### Player
 
 
+# Scanner
 
 
 # Score
