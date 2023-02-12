@@ -3,7 +3,7 @@
 ### PlayerProfileAcitivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Display a new window of the selected player's id, username, total score, global rank | Player |
+| Display a new window of the selected player's id, username, total score, total # of registered scans, global rank | Player |
 | Display a button for other players to send friend request if it is not viewing player's own profile | |
 | Display a button for player to edit their username if it is viewing player's own profile  |  |
 | Display a button for player to change their passwords if it is viewing player's own profile  |  |
@@ -62,7 +62,7 @@
 | Keeps player's username |  |
 | Keeps player's password |  |
 | Keeps player's total score |  |
-| Keeps player's total codes scanned |  |
+| Keeps player's total # of codes scanned |  |
 | Keeps player's global rank |  |
 | Keeps player's profile link |  |
 | Keeps player's current friends' ids |  |
