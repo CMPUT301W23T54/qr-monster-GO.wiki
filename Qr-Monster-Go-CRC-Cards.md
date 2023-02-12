@@ -120,7 +120,7 @@
 | Display a button for the map of nearby scannable codes  |  |
 | Display a button for the player to view their own profile |  |
 | Display a button to open the camera to scan a code |  |
-| Display a button to open photo storage |  |
+| Display a button to open the player's photo collection of saved scanned codes |  |
 | Display a button to check global score rankings |  |
 
 # Scanning and Codes 
