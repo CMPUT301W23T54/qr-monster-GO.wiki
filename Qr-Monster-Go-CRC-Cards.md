@@ -20,12 +20,6 @@
 | Validate any changes made to the player's data  | PlayerStorageController |
 | If the player confirms these changes, the changes should be sent to the PlayerDataStorageController |  |
 
-### PlayerDataStorageActivity
-| Responsibilities | Collaborators |
-| --- | --- |
-|  |  |
-|  |  |
-
 
 ### PlayerDataStorageController
 | Responsibilities | Collaborators |
@@ -123,3 +117,8 @@
 | Display a menu of buttons of activities that player could choose from |  |
 | Display a button for sign out  |  |
 
+### Blank
+| Responsibilities | Collaborators |
+| --- | --- |
+|  |  |
+|  |  |
