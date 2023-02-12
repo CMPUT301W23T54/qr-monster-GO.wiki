@@ -39,6 +39,7 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Get a Player object that based on the data in PlayerDB | PlayerDB |
+| Get a list of Player objects |  |
 | Get and keep the unique user ID of every Player in the PlayerDB |  |
 | Get and keep the most current username of every Player in the PlayerDB |  |
 | Get and keep the most current password of every Player in the PlayerDB |  |
@@ -47,7 +48,7 @@
 | Get and keep the most current list of current friends' ids of every Player in the PlayerDB |  |
 | Get and keep the most current list of pointers to their own saved code images of every Player in the PlayerDB |  |
 | Request PlayerDB to remove all of a player's data |  |
-| Sort the values in PlayerList |  |
+| Sort the documents in PlayerDB based on the ranking of their total score |  |
 | Send the Player's data to PlayerProfileActivity to be displayed |  |
 | Request to update PlayerDB info that is modified in PlayerProfileEditActivity |  |
 | Update a Player object's value(s) |  |
@@ -182,7 +183,7 @@
 | --- | --- |
 | Connect to the Google map program and show the view | CodeDataController |
 | Display pins of code locations recorded nearby |  |
-| Allow user to select and check the info of the code |  |
+| Allow user to click on pin and check the info of the code |  |
 
 
 ### SearchActivity
@@ -197,7 +198,7 @@
 ### GlobalScoreBoardActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Display a list view of the ranking of players |  |
+| Display a list view of the ranking of players | PlayerDB |
 
 
 ### Blank
