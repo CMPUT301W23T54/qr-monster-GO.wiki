@@ -141,12 +141,17 @@
 ### QRCode
 | Responsibilities | Collaborators |
 | --- | --- |
-| Hash a string of information read from the scannable code |  |
+| Keep a string of information read from the OR code |  |
 | Record the hashed code |  |
 | Record a pointer to the stored image |  |
-| Record and print a string presentation of the QR code  |  |
-| Record and  |  |
+| Generate and record a string presentation of the QR code  |  |
+| Generate and record a name for the QR code |  |
 
+### CodeDB
+| Responsibilities | Collaborators |
+| --- | --- |
+|  |  |
+|  |  |
 
 ### Map
 | Responsibilities | Collaborators |
