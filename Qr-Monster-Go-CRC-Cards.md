@@ -17,9 +17,9 @@
 | --- | --- |
 | Display the original values of player's account | Player |
 | Validate any changes made to the player's data  | PlayerStorageController |
-| If the player confirms these changes, the changes should be sent to the PlayerStorageController |  |
+| If the player confirms these changes, the changes should be sent to the PlayerDataStorageController |  |
 
-### PlayerStorageActivity
+### PlayerDataStorageActivity
 | Responsibilities | Collaborators |
 | --- | --- |
 |  |  |
@@ -31,11 +31,23 @@
 |  |  |
 |  |  |
 
-### PlayerStorageController
+
+### PlayerDataStorageController
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays a menu of activity buttons that player can select | Player |
-| Connect player to the selected activity after selection |  |
+| Store a PlayerList which is composed of all player objects contained in the PlayerDB | PlayerDB |
+| Get and keeps the unique user ID of every Player in the PlayerDB |  |
+| Get and keeps the most current username of every Player in the PlayerDB |  |
+| Get and keeps the most current password of every Player in the PlayerDB |  |
+| Get and keeps the most current total score of every Player in the PlayerDB |  |
+| Get and keeps the most current total # of codes scanned of every Player in the PlayerDB |  |
+| Get and keeps the most current list of current friends' ids of every Player in the PlayerDB |  |
+| Get and keeps the most current list of pointers to their own saved code images of every Player in the PlayerDB |  |
+| Request PlayerDB to remove all of a player's data |  |
+| Sort the values in PlayerList |  |
+| Send the Player's data to PlayerProfileActivity to be displayed |  |
+| Request to update PlayerDB info that is modified in PlayerProfileEditActivity |  |
+| Update a Player object's value(s) |  |
 
 
 ### FriendListActivity 
@@ -50,7 +62,9 @@
 ### FriendListEditActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Help adapt the array of friends | FriendList |
+| Update the FriendList on both sides | FriendList |
+| Validate any changes made to the a player's friendlist | Player |
+| If the player confirms these changes, the changes should be sent to the PlayerDataStorageController |  |
 
 
 ### PlayerDB
@@ -68,7 +82,6 @@
 | Connects to the Firebase Firestore database | PlayerDB |
 |  |  |
 
-
 ### Player
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -79,6 +92,32 @@
 | Keeps player's total # of codes scanned |  |
 | Keeps player's global rank |  |
 | Keeps player's profile link |  |
-| Keeps player's current friends' ids |  |
-| Keeps player's saved code images |  |
+| Keeps player's list of current friends' ids |  |
+| Keeps player's list of pointers to their own saved code images |  |
 
+
+# ActivityDirectory
+### Login
+| --- | --- |
+| Display a window to prompt player to log in to their account |  |
+| Display a button for new player to sign up |  |
+| Display a box for player to enter their id |  |
+| Display a box for player to enter their password |  |
+| Display a button for player to login |  |
+
+### SignUp
+| --- | --- |
+| Display a page to prompt player to register a new account |  |
+| Display a box for player to enter their username |  |
+|  |  |
+
+### PlayMenuActivity 
+| Responsibilities | Collaborators |
+| --- | --- |
+| Display a friend request accept window if a player receives a friend request | Player |
+| Display a menu of buttons of activities that player could choose from |  |
+
+### SignOut
+| --- | --- |
+|  |  |
+|  |  |
