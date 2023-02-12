@@ -106,13 +106,15 @@
 ### SignUp
 | Responsibilities | Collaborators |
 | --- | --- |
-| Display a page to prompt player to register a new account |  |
-| Display a box for player to enter their username |  |
+| Display a page to prompt player to register a new account | Player |
+| Display a box for player to enter their username | PlayerDB |
 | Display a box for player to enter their password (at least 6 characters) |  |
 | Display a box for player to confirm their password |  |
 | Display a checkmark if both passwords entered are the same, else a cross mark |  |
 | Display a button to confirm information and sign up |  |
 | Display a window to confirm sign up (?) |  |
+| Create a new Player object and send it to PlayerDB to be stored |  |
+
 
 ### PlayMenuActivity 
 | Responsibilities | Collaborators |
