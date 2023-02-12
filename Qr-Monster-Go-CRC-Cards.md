@@ -75,15 +75,15 @@
 ### Player
 | Responsibilities | Collaborators |
 | --- | --- |
-| Keeps player's user ID |  |
-| Keeps player's username |  |
-| Keeps player's password |  |
-| Keeps player's total score |  |
-| Keeps player's total # of codes scanned |  |
-| Keeps player's global rank |  |
-| Keeps player's profile link |  |
-| Keeps player's list of current friends' ids |  |
-| Keeps player's list of pointers to their own saved code images |  |
+| Keep player's user ID |  |
+| Keep player's username |  |
+| Keep player's password |  |
+| Keep player's total score |  |
+| Keep player's total # of codes scanned |  |
+| Keep player's global rank |  |
+| Keep player's profile link |  |
+| Keep player's list of current friends' ids |  |
+| Keep player's list of pointers to their own saved code images |  |
 
 
 # ActivityDirectory
@@ -124,13 +124,28 @@
 
 # Scanning and Codes 
 
-### Camera
+### ScanActivity
 | Responsibilities | Collaborators |
 | --- | --- |
 | Open user's camera |  |
+| Connect to the program that recognize the code |  |
 | Recognize scannable code |  |
-| Once detected, return and show user the score of that code |  |
-| Prompt user for a image and a geolocation |  |
+| Once detected, return and show user the score of that code and prompt user for a image and a geolocation |  |
+
+### Code
+| Responsibilities | Collaborators |
+| --- | --- |
+| Keep a string of information read from any types of scannable code |  |
+|  |  |
+
+### QRCode
+| Responsibilities | Collaborators |
+| --- | --- |
+| Hash a string of information read from the scannable code |  |
+| Record the hashed code |  |
+| Record a pointer to the stored image |  |
+| Record and print a string presentation of the QR code  |  |
+| Record and  |  |
 
 
 ### Map
