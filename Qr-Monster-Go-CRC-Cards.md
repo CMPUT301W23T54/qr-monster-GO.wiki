@@ -70,7 +70,7 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Connects to the Firebase Firestore database | PlayerDB |
-|  |  |
+
 
 ### Player
 | Responsibilities | Collaborators |
@@ -96,6 +96,7 @@
 | Display a box for player to enter their id |  |
 | Display a box for player to enter their password |  |
 | Display a button for player to login |  |
+
 
 ### SignUp
 | Responsibilities | Collaborators |
@@ -141,7 +142,7 @@
 ### QRCode
 | Responsibilities | Collaborators |
 | --- | --- |
-| Keep a string of information read from the OR code |  |
+| Keep a string of information read from the QR code |  |
 | Record the hashed code |  |
 | Record a pointer to the stored image |  |
 | Generate and record a string presentation of the QR code  |  |
@@ -150,7 +151,21 @@
 ### CodeDB
 | Responsibilities | Collaborators |
 | --- | --- |
-|  |  |
+| Create a new Code document with a unique code id string, type etc. in the Firebase Firestore database | Code |
+| Once recorded, keep the values unchanged |  |
+| Store the values of a code in the Firebase Firestore database |  |
+| Delete a Code document in the Firebase Firestore database |  |
+
+### CodeDBConnector
+| Responsibilities | Collaborators |
+| --- | --- |
+| Connects to the Firebase Firestore database | PlayerDB |
+
+
+### CodeDataController
+| Responsibilities | Collaborators |
+| --- | --- |
+| Get and keep the code id string |  |
 |  |  |
 
 ### Map
