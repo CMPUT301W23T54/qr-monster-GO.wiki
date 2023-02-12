@@ -91,7 +91,7 @@
 ### Login
 | Responsibilities | Collaborators |
 | --- | --- |
-| Display a window to prompt player to log in to their account |  |
+| Display a window to prompt player to log in to their account | PlayerDataController |
 | Display a button for new player to sign up |  |
 | Display a box for player to enter their id |  |
 | Display a box for player to enter their password |  |
@@ -114,7 +114,7 @@
 ### PlayMenuActivity 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Display a friend request accept window if a player receives a friend request | Player |
+| Display a friend request accept window if a player receives a friend request | PlayerDataController |
 | Display a menu of buttons of activities that player could choose from |  |
 | Display a button for player to search other player |  |
 | Display a button for the map of nearby scannable codes  |  |
@@ -128,7 +128,7 @@
 ### ScanActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Open user's camera |  |
+| Open user's camera | Code |
 | Connect to the program that recognize the code |  |
 | Recognize scannable code |  |
 | Once detected, return and show user the score of that code and prompt user for a image and a geolocation |  |
@@ -136,7 +136,7 @@
 ### Code
 | Responsibilities | Collaborators |
 | --- | --- |
-| Keep a string of information read from any types of scannable code | ScanActivity |
+| Keep a string of information read from any types of scannable code |  |
 | Calculate the score of a code |  |
 
 ### QRCode
@@ -200,9 +200,3 @@
 | --- | --- |
 | Display a list view of the ranking of players | PlayerDB |
 
-
-### Blank
-| Responsibilities | Collaborators |
-| --- | --- |
-|  |  |
-|  |  |
