@@ -178,7 +178,7 @@
 | Create a list of Code/QRCode based on geolocation/list_of_players requirement |  |
 
 
-### Map
+### CodeMapActivity
 | Responsibilities | Collaborators |
 | --- | --- |
 | Display a list of codes recorded nearby | CodeDataController |
