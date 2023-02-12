@@ -3,8 +3,9 @@
 ### PlayerProfileAcitivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Display a new window of the selected player's id, username, total score, total # of registered scans, global rank etc, gotten from PlayerStorageController| Player |
+| Display a new window of the selected player's id, username, total score, total # of registered scans, global rank etc, gotten from PlayerStorageController | Player |
 | Display a button for other players to send friend request if it is not viewing player's own profile | |
+| Display a button for player to check their shared Scan history (code, geolocation) if it is not viewing player's own profile |  |
 | Display a button for player to edit their username if it is viewing player's own profile  |  |
 | Display a button for player to change their passwords if it is viewing player's own profile  |  |
 | Display a button for player to check their current friends list if it is viewing player's own profile  |  |
@@ -55,6 +56,7 @@
 | --- | --- |
 | Display a list of all players' current friends, ordered by alphanumeric order of their usernames | Player |
 | Display a scroller that allow player to scroll (or flip pages?) |  |
+| Display a button that allows player to view their friend's profile |  |
 | Display a button that allows Player to select and delete friends |  |
 | Display a button that allows player to add another friend through ID |  |
 
@@ -109,15 +111,16 @@
 | --- | --- |
 | Display a page to prompt player to register a new account |  |
 | Display a box for player to enter their username |  |
-|  |  |
+| Display a box for player to enter their password (at least 6 characters) |  |
+| Display a box for player to confirm their password |  |
+| Display a checkmark if both passwords entered are the same, else a cross mark |  |
+| Display a button to confirm information and sign up |  |
+| Display a window to confirm sign up (?) |  |
 
 ### PlayMenuActivity 
 | Responsibilities | Collaborators |
 | --- | --- |
 | Display a friend request accept window if a player receives a friend request | Player |
 | Display a menu of buttons of activities that player could choose from |  |
+| Display a button for sign out  |  |
 
-### SignOut
-| --- | --- |
-|  |  |
-|  |  |
