@@ -181,7 +181,9 @@
 ### CodeMapActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Display a list of codes recorded nearby | CodeDataController |
+|  |  |
+|  |  |
+| Display a map of codes recorded nearby | CodeDataController |
 | Allow user to select and check the info of the code |  |
 
 
