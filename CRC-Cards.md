@@ -11,6 +11,7 @@
 | Display a button for player to check their stored code images if it is viewing player's own profile  |  |
 
 ### PlayerProfileEditAcitivity
+| Responsibilities | Collaborators |
 | --- | --- |
 | Display the original value of player user name | Player |
 | Validate any changes made to the player's username  |  |
