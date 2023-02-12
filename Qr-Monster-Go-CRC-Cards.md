@@ -3,8 +3,8 @@
 ### PlayerProfileAcitivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Display a new window of the selected player's id, username, total score, total # of registered scans, global rank etc, gotten from PlayerStorageController | Player |
-| Display a button for other players to send friend request if it is not viewing player's own profile | |
+| Display a new window of the selected player's id, username, total score, total # of registered scans, global rank etc, gotten from PlayerStorageController | PlayerDataStorageController |
+| Display a button for other players to send friend request if it is not viewing player's own profile | PlayerProfileEditAcitivity |
 | Display a button for player to check their shared Scan history (code, geolocation) if it is not viewing player's own profile |  |
 | Display a button for player to edit their username if it is viewing player's own profile  |  |
 | Display a button for player to change their passwords if it is viewing player's own profile  |  |
@@ -26,24 +26,18 @@
 |  |  |
 |  |  |
 
-### PlayerStorageCon
-| Responsibilities | Collaborators |
-| --- | --- |
-|  |  |
-|  |  |
-
 
 ### PlayerDataStorageController
 | Responsibilities | Collaborators |
 | --- | --- |
 | Store a PlayerList which is composed of all player objects contained in the PlayerDB | PlayerDB |
-| Get and keeps the unique user ID of every Player in the PlayerDB |  |
-| Get and keeps the most current username of every Player in the PlayerDB |  |
-| Get and keeps the most current password of every Player in the PlayerDB |  |
-| Get and keeps the most current total score of every Player in the PlayerDB |  |
-| Get and keeps the most current total # of codes scanned of every Player in the PlayerDB |  |
-| Get and keeps the most current list of current friends' ids of every Player in the PlayerDB |  |
-| Get and keeps the most current list of pointers to their own saved code images of every Player in the PlayerDB |  |
+| Get and keep the unique user ID of every Player in the PlayerDB |  |
+| Get and keep the most current username of every Player in the PlayerDB |  |
+| Get and keep the most current password of every Player in the PlayerDB |  |
+| Get and keep the most current total score of every Player in the PlayerDB |  |
+| Get and keep the most current total # of codes scanned of every Player in the PlayerDB |  |
+| Get and keep the most current list of current friends' ids of every Player in the PlayerDB |  |
+| Get and keep the most current list of pointers to their own saved code images of every Player in the PlayerDB |  |
 | Request PlayerDB to remove all of a player's data |  |
 | Sort the values in PlayerList |  |
 | Send the Player's data to PlayerProfileActivity to be displayed |  |
