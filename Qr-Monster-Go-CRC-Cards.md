@@ -52,8 +52,8 @@
 ### FriendListEditActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Update the FriendList on both sides | FriendListActivity |
-| Validate any changes made to the a player's friendlist | PlayerDataStorageController |
+| Update the FriendList on both sides | PlayerDataStorageController |
+| Validate any changes made to the a player's friendlist |  |
 | If the player confirms these changes, the changes should be sent to the PlayerDataStorageController |  |
 
 
