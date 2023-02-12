@@ -21,6 +21,20 @@
 | If the player confirms these changes, the changes should be sent to the PlayerDataStorageController |  |
 
 
+### PlayerDB
+| Responsibilities | Collaborators |
+| --- | --- |
+| Create a new player with a unique player id, username, password etc. in the Firebase Firestore database | Player |
+| Update the values of a player in the Firebase Firestore database | PlayerDBConnector |
+| Read the saved data of a player in the Firebase Firestore database |  |
+| Delete a player in the Firebase Firestore database |  |
+
+
+### PlayerDBConnector
+| Responsibilities | Collaborators |
+| --- | --- |
+| Connects to the Firebase Firestore database | PlayerDB |
+
 ### PlayerDataStorageController
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -39,6 +53,20 @@
 | Update a Player object's value(s) |  |
 
 
+### Player
+| Responsibilities | Collaborators |
+| --- | --- |
+| Keep player's user ID |  |
+| Keep player's username |  |
+| Keep player's password |  |
+| Keep player's total score |  |
+| Keep player's total # of codes scanned |  |
+| Keep player's global rank |  |
+| Keep player's profile link |  |
+| Keep player's list of current friends' ids |  |
+| Keep player's list of pointers to their own saved code images |  |
+
+
 ### FriendListActivity 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -55,35 +83,6 @@
 | Update the FriendList on both sides | PlayerDataStorageController |
 | Validate any changes made to the a player's friendlist |  |
 | If the player confirms these changes, the changes should be sent to the PlayerDataStorageController |  |
-
-
-### PlayerDB
-| Responsibilities | Collaborators |
-| --- | --- |
-| Create a new player with a unique player id, username, password etc. in the Firebase Firestore database | Player |
-| Update the values of a player in the Firebase Firestore database | PlayerDBConnector |
-| Read the saved data of a player in the Firebase Firestore database |  |
-| Delete a player in the Firebase Firestore database |  |
-
-
-### PlayerDBConnector
-| Responsibilities | Collaborators |
-| --- | --- |
-| Connects to the Firebase Firestore database | PlayerDB |
-
-
-### Player
-| Responsibilities | Collaborators |
-| --- | --- |
-| Keep player's user ID |  |
-| Keep player's username |  |
-| Keep player's password |  |
-| Keep player's total score |  |
-| Keep player's total # of codes scanned |  |
-| Keep player's global rank |  |
-| Keep player's profile link |  |
-| Keep player's list of current friends' ids |  |
-| Keep player's list of pointers to their own saved code images |  |
 
 
 # ActivityDirectory
@@ -181,9 +180,8 @@
 ### CodeMapActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-|  |  |
-|  |  |
-| Display a map of codes recorded nearby | CodeDataController |
+| Connect to the Google map program and show the view | CodeDataController |
+| Display pins of code locations recorded nearby |  |
 | Allow user to select and check the info of the code |  |
 
 
