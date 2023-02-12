@@ -120,8 +120,8 @@
 | Display a button for the map of nearby scannable codes  |  |
 | Display a button for the player to view their own profile |  |
 | Display a button to open the camera to scan a code |  |
-| Display a button to open photo storage and  |  |
-
+| Display a button to open photo storage |  |
+| Display a button to check global score rankings |  |
 
 # Scanning and Codes 
 
@@ -136,13 +136,14 @@
 ### Code
 | Responsibilities | Collaborators |
 | --- | --- |
-| Keep a string of information read from any types of scannable code |  |
-|  |  |
+| Keep a string of information read from any types of scannable code | ScanActivity |
+| Calculate the score of a code |  |
 
 ### QRCode
 | Responsibilities | Collaborators |
 | --- | --- |
-| Keep a string of information read from the QR code |  |
+| Keep a string of information read from the QR code | Code |
+| Calculate the score of a QR code |  |
 | Record the hashed code |  |
 | Record a pointer to the stored image |  |
 | Generate and record a string presentation of the QR code  |  |
@@ -152,8 +153,8 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Create a new Code document with a unique code id string, type etc. in the Firebase Firestore database | Code |
-| Once recorded, keep the values unchanged | CodeDBConnector |
-| Store the values of a code in the Firebase Firestore database |  |
+| Once recorded, keep the values unchanged | CodeDataController |
+| Store the values of a code in the Firebase Firestore database | CodeDBConnector |
 | Delete a Code document in the Firebase Firestore database |  |
 
 
@@ -174,14 +175,29 @@
 | Get and keep the code name in the CodeDB |  |
 | Get and keep the code geolocation in the CodeDB |  |
 | Get and keep the code image in the CodeDB |  |
-| Create a list of Code/QRCode based on geolocation/player requirement |  |
+| Create a list of Code/QRCode based on geolocation/list_of_players requirement |  |
 
 
 ### Map
 | Responsibilities | Collaborators |
 | --- | --- |
-| Display a list of codes recorded nearby |  |
-|  |  |
+| Display a list of codes recorded nearby | CodeDataController |
+| Allow user to select and check the info of the code |  |
+
+
+### SearchActivity
+| Responsibilities | Collaborators |
+| --- | --- |
+| Display in a new search page |  |
+| Display a search box that allows user to type in username to search for other user |  |
+| Display a button for user to start search |  |
+| Display a list of searched results after clicking the search |  |
+
+
+### GlobalScoreBoardActivity
+| Responsibilities | Collaborators |
+| --- | --- |
+| Display a list view of the ranking of players |  |
 
 
 ### Blank
