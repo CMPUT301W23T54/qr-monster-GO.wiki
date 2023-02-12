@@ -115,7 +115,22 @@
 | --- | --- |
 | Display a friend request accept window if a player receives a friend request | Player |
 | Display a menu of buttons of activities that player could choose from |  |
-| Display a button for sign out  |  |
+| Display a button for player to search other player |  |
+| Display a button for the map of nearby scannable codes  |  |
+| Display a button for the player to view their own profile |  |
+| Display a button to open the camera to scan a code |  |
+| Display a button to open photo storage and  |  |
+
+
+# Scanning and Codes 
+
+### Camera
+| Responsibilities | Collaborators |
+| --- | --- |
+| Open user's camera |  |
+| Recognize scannable code |  |
+|  |  |
+| Display a try again message if the image couldn't be recognized |  |
 
 ### Blank
 | Responsibilities | Collaborators |
