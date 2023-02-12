@@ -3,7 +3,7 @@
 ### PlayerProfileAcitivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Display a new window of the selected player's id, username, total score, total # of registered scans, global rank etc, gotten from PlayerStorageController | PlayerDataStorageController |
+| Display a new window of the selected player's id, username, total score, total # of registered scans, global rank etc, gotten from PlayerDataStorageController | PlayerDataStorageController |
 | Display a button for other players to send friend request if it is not viewing player's own profile | PlayerProfileEditAcitivity |
 | Display a button for player to check their shared Scan history (code, geolocation) if it is not viewing player's own profile |  |
 | Display a button for player to edit their username if it is viewing player's own profile  |  |
