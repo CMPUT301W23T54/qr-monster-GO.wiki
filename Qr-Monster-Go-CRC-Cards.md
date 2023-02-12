@@ -16,8 +16,8 @@
 ### PlayerProfileEditAcitivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Display the original values of player's account | Player |
-| Validate any changes made to the player's data  | PlayerStorageController |
+| Display the original values of player's account | PlayerDataStorageController |
+| Validate any changes made to the player's data  |  |
 | If the player confirms these changes, the changes should be sent to the PlayerDataStorageController |  |
 
 
@@ -42,7 +42,7 @@
 ### FriendListActivity 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Display a list of all players' current friends, ordered by alphanumeric order of their usernames | Player |
+| Display a list of all players' current friends, ordered by alphanumeric order of their usernames | PlayerDataStorageController |
 | Display a scroller that allow player to scroll (or flip pages?) |  |
 | Display a button that allows player to view their friend's profile |  |
 | Display a button that allows Player to select and delete friends |  |
@@ -52,8 +52,8 @@
 ### FriendListEditActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Update the FriendList on both sides | FriendList |
-| Validate any changes made to the a player's friendlist | Player |
+| Update the FriendList on both sides | FriendListActivity |
+| Validate any changes made to the a player's friendlist | PlayerDataStorageController |
 | If the player confirms these changes, the changes should be sent to the PlayerDataStorageController |  |
 
 
