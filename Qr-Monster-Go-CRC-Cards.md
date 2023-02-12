@@ -24,7 +24,7 @@
 ### PlayerDataStorageController
 | Responsibilities | Collaborators |
 | --- | --- |
-| Store a PlayerList which is composed of all player objects contained in the PlayerDB | PlayerDB |
+| Get a Player object that based on the data in PlayerDB | PlayerDB |
 | Get and keep the unique user ID of every Player in the PlayerDB |  |
 | Get and keep the most current username of every Player in the PlayerDB |  |
 | Get and keep the most current password of every Player in the PlayerDB |  |
@@ -152,21 +152,30 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Create a new Code document with a unique code id string, type etc. in the Firebase Firestore database | Code |
-| Once recorded, keep the values unchanged |  |
+| Once recorded, keep the values unchanged | CodeDBConnector |
 | Store the values of a code in the Firebase Firestore database |  |
 | Delete a Code document in the Firebase Firestore database |  |
+
 
 ### CodeDBConnector
 | Responsibilities | Collaborators |
 | --- | --- |
-| Connects to the Firebase Firestore database | PlayerDB |
+| Connects to the Firebase Firestore database | CodeDB |
 
 
 ### CodeDataController
 | Responsibilities | Collaborators |
 | --- | --- |
-| Get and keep the code id string |  |
-|  |  |
+| Get a new Code/QRCode object based on data from CodeDB | Code |
+| Get and keep the code id string in the CodeDB | CodeDB |
+| Get and keep the code visualization in the CodeDB | QRCode |
+| Get and keep the code type in the CodeDB |  |
+| Get and keep the code list of players discovered in the CodeDB |  |
+| Get and keep the code name in the CodeDB |  |
+| Get and keep the code geolocation in the CodeDB |  |
+| Get and keep the code image in the CodeDB |  |
+| Create a list of Code/QRCode based on geolocation/player requirement |  |
+
 
 ### Map
 | Responsibilities | Collaborators |
