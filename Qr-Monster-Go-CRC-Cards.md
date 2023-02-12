@@ -129,8 +129,16 @@
 | --- | --- |
 | Open user's camera |  |
 | Recognize scannable code |  |
+| Once detected, return and show user the score of that code |  |
+| Prompt user for a image and a geolocation |  |
+
+
+### Map
+| Responsibilities | Collaborators |
+| --- | --- |
+| Display a list of codes recorded nearby |  |
 |  |  |
-| Display a try again message if the image couldn't be recognized |  |
+
 
 ### Blank
 | Responsibilities | Collaborators |
