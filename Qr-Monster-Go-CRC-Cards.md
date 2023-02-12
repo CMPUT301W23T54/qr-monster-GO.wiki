@@ -99,7 +99,9 @@
 
 
 # ActivityDirectory
+
 ### Login
+| Responsibilities | Collaborators |
 | --- | --- |
 | Display a window to prompt player to log in to their account |  |
 | Display a button for new player to sign up |  |
@@ -108,6 +110,7 @@
 | Display a button for player to login |  |
 
 ### SignUp
+| Responsibilities | Collaborators |
 | --- | --- |
 | Display a page to prompt player to register a new account |  |
 | Display a box for player to enter their username |  |
