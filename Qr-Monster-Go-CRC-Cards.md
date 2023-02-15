@@ -200,3 +200,10 @@
 | --- | --- |
 | Display a list view of the ranking of players | PlayerDB |
 
+### PinnedCodeActivity
+| Responsibilities | Collaborators |
+| --- | --- |
+| Display the geolocation and picture of the code | PlayerDB |
+| Display a button that allows player to write a comment |  |
+
+
