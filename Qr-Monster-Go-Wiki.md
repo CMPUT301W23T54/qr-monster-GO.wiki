@@ -9,7 +9,7 @@ We will record meeting summary, communication highlights, work progress, and pro
 [Project Backlog](https://github.com/orgs/CMPUT301W23T54/projects/4)
 
 ### Week 6
-[Meeting Minutes # 2](https://github.com/CMPUT301W23T54/qr-monster-GO/wiki/Meeting-Minutes-%232)
+[Meeting Minutes # 2](https://github.com/CMPUT301W23T54/qr-monster-GO/wiki/Meeting-Minutes-%23-2)
 
 
 ### Week 7
