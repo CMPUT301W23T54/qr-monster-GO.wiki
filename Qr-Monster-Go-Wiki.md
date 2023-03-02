@@ -1,6 +1,6 @@
 This is the wiki page for our 301 program Qr-Monster-GO
 
-We will record meeting summary, communication highlights, work progress, and programming idea in this section.
+We will record meeting summary, communication highlights, work progress, and programming ideas in this section.
 
 
 ### Week 5 
